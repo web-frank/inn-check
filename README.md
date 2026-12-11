@@ -2,6 +2,9 @@
 
 # inn-check
 
+[![CI](https://github.com/web-frank/inn-check/actions/workflows/ci.yml/badge.svg)](https://github.com/web-frank/inn-check/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Check Russian business identifiers offline, before they reach your forms or API.
 
 **846 bytes min+gzip** (1,744 bytes minified ESM; Node 22, gzip level 9). Zero runtime dependencies.
@@ -53,8 +56,6 @@ npm run build
 npm test
 ```
 
-Build prints the full minified ESM size and gzip level 9 size on Node 22; no tree shaking. ESM/CommonJS have separate `.d.ts`/`.d.cts` declarations. CI uses Node 22. `GITHUB.md` is an ignored local publication draft. Repository organization is the working name `frankweb-labs`.
+Build prints the full minified ESM size and gzip level 9 size on Node 22; no tree shaking. ESM/CommonJS have separate `.d.ts`/`.d.cts` declarations. CI uses Node 22. `GITHUB.md` is an ignored local publication draft.
 
 MIT © 2026 Daniel Raskopin.
-
-Part of frankweb-labs — tools for Russian/CIS business software

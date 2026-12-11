@@ -27,7 +27,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/frankweb-labs/inn-check.git"
+    "url": "https://github.com/web-frank/inn-check.git"
+  },
+  "homepage": "https://github.com/web-frank/inn-check#readme",
+  "bugs": {
+    "url": "https://github.com/web-frank/inn-check/issues"
   },
   "keywords": [
     "inn",

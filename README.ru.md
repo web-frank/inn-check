@@ -2,6 +2,9 @@
 
 # inn-check
 
+[![CI](https://github.com/web-frank/inn-check/actions/workflows/ci.yml/badge.svg)](https://github.com/web-frank/inn-check/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Проверка российских реквизитов по формату и контрольным числам — без сети.
 
 **846 байт min+gzip** (1 744 байта минифицированного ESM; Node 22, gzip level 9). Без runtime-зависимостей.
@@ -49,8 +52,6 @@ const result = validate('7701AB001', 'kpp');
 
 Откройте [demo/index.html](demo/index.html) файлом: библиотека встроена, сеть не нужна. Кнопка загружает синтетический пример выбранного типа. Данные никуда не отправляются.
 
-`npm ci`, `npm run build`, `npm test`. Сборка обновляет демо и измеряет полный ESM после минификации и gzip level 9 на Node 22. Есть отдельные типы `.d.ts`/`.d.cts`; CI — Node 22. `GITHUB.md` исключён из Git. `frankweb-labs` — рабочее имя организации.
+`npm ci`, `npm run build`, `npm test`. Сборка обновляет демо и измеряет полный ESM после минификации и gzip level 9 на Node 22. Есть отдельные типы `.d.ts`/`.d.cts`; CI — Node 22. `GITHUB.md` исключён из Git.
 
 MIT © 2026 Daniel Raskopin.
-
-Part of frankweb-labs — tools for Russian/CIS business software
